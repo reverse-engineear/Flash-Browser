@@ -1,0 +1,47 @@
+schema: 1
+
+bugzilla:
+  product: Toolkit
+  component: "General"
+
+origin:
+  name: brotli
+  description: C API headers for the Brotli compression algorithm
+
+  url: https://github.com/google/brotli
+
+  release: 4792c8e4c4235f6b501f13dbd07a8b4b253eee21 (2026-04-08T19:24:31Z).
+  revision: 4792c8e4c4235f6b501f13dbd07a8b4b253eee21
+
+  license: MIT
+
+vendoring:
+  url: https://github.com/google/brotli
+  source-hosting: github
+  tracking: commit
+
+  exclude:
+    - ".*"
+    - "*"
+    - docs
+    - go
+    - python
+    - scripts
+    - java
+    - tests
+    - c/tools
+
+  include:
+    - c/include/
+
+  keep:
+    - LICENSE
+    - BrotliUtils.cpp
+    - BrotliUtils.h
+
+  update-actions:
+    - action: move-dir
+      from: '{vendor_dir}/c/include'
+      to: '{vendor_dir}/include'
+    - action: delete-path
+      path: '{vendor_dir}/c'
