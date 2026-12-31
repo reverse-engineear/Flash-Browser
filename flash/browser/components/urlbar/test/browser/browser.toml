@@ -1,0 +1,4 @@
+[DEFAULT]
+tags = "flash_urlbar"
+
+["browser_doubleClickSelectsAll.js"]

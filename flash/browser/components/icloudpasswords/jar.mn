@@ -1,0 +1,11 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+browser.jar:
+    content/browser/flash/icloudpasswords/aboutLogins.css  (aboutLogins.css)
+    content/browser/flash/icloudpasswords/ICloudPasswordsQRWorker.js  (ICloudPasswordsQRWorker.js)
+    content/browser/flash/icloudpasswords/third_party/jsqr/jsQR.js  (third_party/jsqr/jsQR.js)
+    content/browser/flash/icloudpasswords/pinDialog.xhtml  (pinDialog.xhtml)
+    content/browser/flash/icloudpasswords/pinDialog.js     (pinDialog.js)
+    content/browser/flash/icloudpasswords/pinDialog.css    (pinDialog.css)

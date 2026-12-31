@@ -1,0 +1,24 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+Library("zlib")
+
+if CONFIG["MOZ_SYSTEM_ZLIB"]:
+    OS_LIBS += CONFIG["MOZ_ZLIB_LIBS"]
+elif CONFIG["USE_LIBZ_RS"]:
+    EXPORTS += [
+        "/modules/zlib/src/mozzconf.h",
+        "/modules/zlib/src/zconf.h",
+        "/modules/zlib/src/zlib.h",
+    ]
+
+    DIRS += ["rust"]
+    USE_LIBS += ["moz_zlib"]
+else:
+    DIRS += [
+        "../../../modules/zlib",
+    ]
+
+if not CONFIG["JS_STANDALONE"]:
+    TEST_DIRS += ["tests"]

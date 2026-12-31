@@ -1,0 +1,8 @@
+<services>
+  <service name="download_url">
+    <param name="protocol">https</param>
+    <param name="host">cdn.flash.com</param>
+    <param name="path">flash/releases/@UPSTREAM_VERSION@/Linux_@RPM_ARCH@/flash-@UPSTREAM_VERSION@.tar.bz2</param>
+    <param name="filename">flash-@PACKAGE_VERSION@.tar.bz2</param>
+  </service>
+</services>

@@ -1,0 +1,235 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+flash-blocker-header = Blocáil Fógraí
+flash-blocker-intro-description = Cuireann sé bac ar fhógraí, ar scripteanna rianaithe, agus ar iarratais eile nach dteastaíonn uait le haghaidh lódálacha leathanaigh níos tapúla agus níos lú seachrán.
+flash-blocker-setting-on =
+    .label = Ar
+flash-blocker-setting-on-summary = Blocann sé fógraí agus rianaitheoirí le tionchar íosta ar luchtú leathanaigh.
+flash-blocker-setting-on-description = Cuireann Flash bac ar na nithe seo a leanas:
+flash-blocker-blocks-ads = Fógraí agus iarratais líonra fógraí
+flash-blocker-blocks-tracking = Scripteanna rianaithe agus picteilíní
+flash-blocker-blocks-annoyances = Fuinneoga aníos agus forleagan míchaoithiúlachta (le liostaí míchaoithiúlachta cumasaithe)
+flash-blocker-partner-funding-title = Tacaigh le forbairt Flash
+flash-blocker-partner-funding-description = Tá Flash saor in aisce, foinse oscailte agus neamhspleách. Is trí fhógraí a cheadú ar leathanaigh chomhpháirtithe cuardaigh a mhaoiniú a dhéanann Flash forbairt agus bonneagar. Is féidir leat é seo a mhúchadh am ar bith, ach is é an bealach is fusa chun tacú leis an tionscadal ná é a choinneáil ar siúl.
+flash-blocker-setting-off =
+    .label = As
+flash-blocker-setting-off-description = Ní chuireann Flash bac ar aon fhógraí ná rianaitheoirí. Is féidir le síntí tríú páirtí ábhar a bhlocáil go neamhspleách fós.
+flash-blocker-dropdown-label =
+    .value = Fógraí comhpháirtíochta cuardaigh:
+flash-blocker-dropdown-option-partner-exception =
+    .label = Ceadaigh ar chomhpháirtithe cuardaigh Flash
+flash-blocker-dropdown-option-block-everything =
+    .label = Toirmeasc ar chomhpháirtithe cuardaigh Flash
+flash-blocker-manage-filter-lists =
+    .label = Bainistigh Liostaí Scagaire…
+flash-blocker-custom-filter-lists =
+    .label = Liostaí Scagaire Saincheaptha…
+flash-blocker-filter-lists-window =
+    .title = Liostaí scagairí blocála fógraí
+flash-blocker-filter-lists-dialog =
+    .buttonlabelaccept = Sábháil Athruithe
+    .buttonaccesskeyaccept = S
+flash-blocker-filter-lists-description =
+    .value = Roghnaigh cé na liostaí scagaire atá gníomhach.
+flash-blocker-filter-lists-active-count =
+    .value = { $activeCount } gníomhach de { $totalCount }
+flash-blocker-filter-lists-column-enabled =
+    .label = Cumasaithe
+flash-blocker-filter-lists-column-name =
+    .label = Liosta Scagaire
+flash-blocker-filter-lists-column-category =
+    .label = Catagóir
+flash-blocker-filter-lists-enable =
+    .label = Cumasaigh
+flash-blocker-filter-lists-disable =
+    .label = Díchumasaigh
+flash-blocker-extension-detected = Tá blocáil fógraí ionsuite ag Flash anois. Is féidir leat athbhreithniú a dhéanamh ar do shocrú sna socruithe.
+flash-blocker-extension-detected-learn-more =
+    .label = Foghlaim níos mó
+flash-blocker-extension-detected-dismiss =
+    .label = Ná taispeáin arís
+flash-blocker-extension-install-warning = Tá blocálaí fógraí ionsuite ag Flash cheana féin. Má ritheann tú dhá bhacálaí fógraí, d’fhéadfadh sé go mbeadh leathanaigh ag briseadh nó ag luchtú go mall.
+flash-blocker-extension-install-got-it =
+    .label = Tuigim
+flash-blocker-extension-install-learn-more =
+    .label = Foghlaim níos mó
+flash-blocker-third-party-notice-description = Tá { $extensionName } ag blocáil fógraí chomh maith. Is féidir fadhbanna a chruthú má ritheann tú dhá bhacadóir fógraí.
+permissions-exceptions-flash-blocker-window2 =
+    .title = Eisceachtaí maidir le Blocáil Fógraí
+    .style = { permissions-window2.style }
+permissions-exceptions-manage-flash-blocker-desc = Is féidir leat a shonrú cé na suíomhanna gréasáin a bhfuil blocáil fógraí múchta orthu. Clóscríobh seoladh cruinn an tsuímh ar mhaith leat a bhainistiú agus ansin cliceáil Cuir Eisceacht leis.
+flash-blocker-toolbar-button =
+    .label = Blocáil fógraí
+    .tooltiptext = Blocáil fógraí
+flash-blocker-panel-not-available = Níl sé ar fáil ar an leathanach seo
+flash-blocker-panel-toggle =
+    .label = Blocáil fógraí ar an suíomh seo
+    .description = Blocáil fógraí agus rianaitheoirí ar an suíomh seo.
+flash-blocker-panel-disabled = Tá blocáil fógraí múchta
+flash-blocker-panel-site-excepted = Fógraí ceadaithe ar an suíomh seo
+flash-blocker-panel-partner-allowed = Fógraí ceadaithe do chomhpháirtithe cuardaigh
+flash-blocker-stats =
+    { $count ->
+        [one] { $count } fógra blocáilte ar an suíomh seo
+       *[other] { $count } fógra blocáilte ar an suíomh seo
+    }
+flash-blocker-panel-settings-button = Socruithe blocála fógraí
+flash-blocker-show-badge-pref =
+    .label = Taispeáin comhaireamh blocáilte ar chnaipe an bharra uirlisí
+flash-blocker-filter-lists-category-core = Réamhshocrú
+flash-blocker-filter-lists-category-privacy = Príobháideacht
+flash-blocker-filter-lists-category-annoyances = Crá croí
+flash-blocker-filter-lists-category-optional = Roghnach
+flash-blocker-filter-lists-category-regional = Réigiúnach
+flash-blocker-filter-lists-search =
+    .placeholder = Cuardaigh liostaí scagaire…
+flash-blocker-filter-lists-empty-state = Níl aon liostaí scagaire ar fáil.
+flash-blocker-filter-lists-refresh-now =
+    .label = Athnuachan Anois
+flash-blocker-filter-lists-last-updated = Nuashonraithe { $date }
+flash-blocker-filter-lists-never-updated =
+    .value = Níor nuashonraíodh fós
+flash-blocker-filter-lists-next-refresh =
+    .value = An chéad athnuachan eile: { $date }
+flash-blocker-filter-lists-next-refresh-unknown =
+    .value = An chéad athnuachan eile: anaithnid
+flash-blocker-custom-filter-lists-window =
+    .title = Liostaí Scagaire Saincheaptha
+flash-blocker-custom-filter-lists-dialog =
+    .buttonlabelaccept = Sábháil Athruithe
+    .buttonaccesskeyaccept = S
+flash-blocker-custom-filter-lists-description = Cuir URLanna liostaí scagaire saincheaptha leis. Gheofar liostaí agus cuirfear i bhfeidhm iad taobh le scagairí ionsuite.
+flash-blocker-filter-lists-custom-heading =
+    .value = Liostaí Scagaire Saincheaptha
+flash-blocker-filter-lists-custom-input =
+    .placeholder = Cuir isteach URL an liosta scagairí…
+flash-blocker-filter-lists-custom-url-label =
+    .value = URL liosta scagaire
+flash-blocker-filter-lists-custom-col =
+    .label = URL
+flash-blocker-filter-lists-custom-add =
+    .label = Cuir leis
+flash-blocker-filter-lists-custom-remove =
+    .label = Bain
+flash-blocker-filter-lists-custom-remove-all =
+    .label = Bain Gach Rud
+flash-blocker-filter-lists-custom-empty =
+    .value = Níor cuireadh aon liostaí scagaire saincheaptha leis.
+flash-blocker-custom-filters =
+    .label = Mo Scagairí…
+flash-blocker-custom-filters-window =
+    .title = Mo Scagairí
+flash-blocker-custom-filters-dialog =
+    .buttonlabelaccept = Sábháil Athruithe
+    .buttonaccesskeyaccept = S
+flash-blocker-custom-filters-description = Cuir do rialacha blocála fógraí féin leis. Úsáideann siad seo comhréir chaighdeánach scagaire uBlock Origin agus cuirtear i bhfeidhm iad taobh le do liostaí scagaire cumasaithe.
+flash-blocker-custom-filters-empty =
+    .value = Gan aon scagairí saincheaptha.
+flash-blocker-custom-filters-status =
+    { $count ->
+        [0] Gan aon scagairí saincheaptha.
+        [one] 1 scagaire saincheaptha.
+       *[other] { $count } scagairí saincheaptha.
+    }
+flash-blocker-custom-filters-status-unsaved = Athruithe gan sábháil.
+flash-blocker-custom-filters-import =
+    .label = Iompórtáil…
+flash-blocker-custom-filters-export =
+    .label = Easpórtáil…
+flash-blocker-custom-filters-load-error-title = Theip ar an luchtú
+flash-blocker-custom-filters-load-error = Níorbh fhéidir scagairí saincheaptha a luchtú.
+flash-blocker-custom-filters-save-error-title = Theip ar shábháil
+flash-blocker-custom-filters-save-error = Níorbh fhéidir na scagairí saincheaptha a shábháil.
+flash-blocker-custom-filters-import-error-title = Theip ar an allmhairiú
+flash-blocker-custom-filters-import-error = Níorbh fhéidir an comhad roghnaithe a allmhairiú.
+flash-blocker-custom-filters-export-error-title = Theip ar an easpórtáil
+flash-blocker-custom-filters-export-error = Níorbh fhéidir scagairí saincheaptha a easpórtáil.
+flash-blocker-custom-filters-import-picker-title = Scagairí saincheaptha a allmhairiú
+flash-blocker-custom-filters-export-picker-title = Easpórtáil scagairí saincheaptha
+flash-blocker-custom-filters-import-replace-title = Scagairí reatha a athsholáthar?
+flash-blocker-custom-filters-import-replace-message = Cuirfidh an t-iompórtáil gach rud atá san eagarthóir faoi láthair in ionad an ruda eile.
+flash-blocker-extension-fallback-name-this = an síneadh seo
+flash-blocker-extension-fallback-name-your = do shíneadh
+flash-blocker-spotlight-title = Tá blocáil fógraí san áireamh i Flash anois
+flash-blocker-spotlight-subtitle = Thugamar faoi deara go bhfuil { $extensionName } suiteáilte agat. Tá blocálaí fógraí féin ag Flash anois. Cuidíonn sé le Flash a thacú, ach is leatsa an cinneadh.
+flash-blocker-spotlight-primary-button = Coinnigh mo shocrú reatha
+flash-blocker-spotlight-secondary-button = Socruithe athbhreithnithe
+flash-blocker-prompt-title = Blocáil fógraí Flash
+flash-blocker-reenable-conflict-message = Is féidir le blocáil fógraí Flash agus “{ $extensionName }” araon briseadh sna leathanaigh. Cé acu ceann ar mhaith leat a choinneáil?
+flash-blocker-reenable-use-built-in = Bain úsáid as bacadóir ionsuite
+flash-blocker-reenable-keep-extension = Coinnigh bacóir síneadh
+flash-blocker-extension-install-manage-settings = Is féidir leat blocáil fógraí a bhainistiú i Socruithe > Príobháideacht & Slándáil.
+flash-blocker-extension-install-anyway = Suiteáil ar aon nós
+flash-blocker-extension-install-keep-built-in = Coinnigh ort ag úsáid an bhacóra ionsuite
+pane-flash-blocker-title = Blocáil Fógraí
+    .title = { pane-flash-blocker-title }
+flash-blocker-pane-header =
+    .heading = Blocáil Fógraí
+flash-blocker-group =
+    .label = Blocáil fógraí
+    .description = Cuireann sé bac ar fhógraí, scripteanna rianaithe, agus iarratais eile nach dteastaíonn uait le haghaidh lódálacha leathanaigh níos tapúla agus níos lú seachrán.
+flash-blocker-enabled-toggle =
+    .label = Fógraí agus rianaitheoirí a bhlocáil
+    .description = Cuireann sé bac ar fhógraí agus rianaitheoirí agus bíonn tionchar íosta aige ar luchtú leathanaigh.
+flash-blocker-extension-notice =
+    .message = { $extensionName } ag blocáil fógraí freisin. Is féidir fadhbanna a chruthú má ritheann tú dhá bhacadóir fógraí.
+flash-blocker-partner-select =
+    .label = Fógraí comhpháirtithe cuardaigh
+    .description = Tá Flash saor in aisce, foinse oscailte, agus neamhspleách. Is trí fhógraí a cheadú ar leathanaigh chomhpháirtithe cuardaigh a mhaoiniú Flash forbairt agus bonneagar. Is féidir leat é seo a mhúchadh am ar bith, ach is é an bealach is fusa chun tacú leis an tionscadal ná é a choinneáil ar siúl.
+flash-blocker-lists-group =
+    .label = Scag liostaí
+flash-blocker-manage-lists-button =
+    .label = Bainistigh liostaí scagaire
+flash-blocker-custom-lists-button =
+    .label = Liostaí scagaire saincheaptha
+flash-blocker-my-filters-button =
+    .label = Mo scagairí
+flash-blocker-exceptions-group =
+    .label = Eisceachtaí
+flash-blocker-exceptions-button =
+    .label = Bainistigh eisceachtaí
+flash-blocked-page-title = Chuir Flash bac ar an leathanach seo
+flash-blocked-page-heading = Chuir Flash bac ar an leathanach seo
+flash-blocked-page-description = Cuireadh bac ar an leathanach seo le riail scagaire blocála fógraí.
+flash-blocked-page-details =
+    .aria-label = Sonraí leathanaigh blocáilte
+flash-blocked-page-blocked-url-label = URL blocáilte
+flash-blocked-page-matched-rule-label = Riail mheaitseáilte
+flash-blocked-page-unavailable = Gan a bheith ar fáil
+flash-blocked-page-hint = Ceadóidh “Lódáil ar aon nós” an suíomh seo go sealadach don chuid eile de do sheisiún.
+flash-blocked-page-go-back = Téigh ar ais
+flash-blocked-page-load-anyway = Luchtaigh ar aon nós
+flash-blocker-panel-hero-count = { $count } blocáilte
+flash-blocker-panel-hero-paused = Sosaithe
+flash-blocker-panel-hero-subtitle = ar { $host }
+flash-blocker-panel-category-ads = Fógraí
+flash-blocker-panel-category-trackers = Rianaitheoirí
+flash-blocker-panel-category-popups = Preabfhuinneoga
+flash-blocker-panel-see-all = Féach ar gach rud atá blocáilte
+flash-blocker-panel-toggle2 =
+    .label = Blocáil fógraí ar an suíomh seo
+flash-blocker-panel-paused-card = Tá an suíomh seo ar do liosta ceadanna. Is féidir fógraí, fuinneoga aníos agus rianaitheoirí a lódáil go dtí go gcuirfidh tú bac air arís.
+flash-blocker-panel-allowlist = Bainistigh an liosta ceadanna
+flash-blocker-panel-allowlist-count =
+    { $count ->
+        [one] { $count } suíomh
+       *[other] { $count } suíomhanna
+    }
+flash-blocker-panel-footer-stats = <b data-l10n-name="total">{ $count }</b> blocáilte an t-am ar fad · { $size } sábháilte
+flash-blocker-panel-footer-settings = Socruithe
+flash-blocker-panel-back =
+    .aria-label = Ar ais
+flash-blocker-panel-detail-title = Blocáilte ar an leathanach seo
+flash-blocker-panel-detail-section-ads = Fógraíocht
+flash-blocker-panel-detail-section-trackers = Rianaitheoirí
+flash-blocker-panel-detail-section-popups = Preabfhuinneoga
+flash-blocker-panel-detail-popup-note =
+    { $count ->
+        [one] { $count } cuireadh bac ar an bhfuinneog aníos go huathoibríoch.
+       *[other] { $count } cuireadh bac ar na fuinneoga aníos go huathoibríoch.
+    }
+flash-blocker-panel-allow-domain = Ceadaigh
+    .aria-label = Ceadaigh { $domain }
+flash-blocker-panel-domain-count = ×{ $count }

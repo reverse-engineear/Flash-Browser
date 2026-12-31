@@ -1,0 +1,31 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+flash-addressbar-header-suggestions =
+    .label = Suggestions
+    .description = Address bar suggestions from { -brand-short-name }.
+
+flash-urlbar-group-suggestions =
+    .label = Suggestions
+
+flash-urlbar-result-menu-manage-suggestions =
+    .label = Manage Suggestions
+    .accesskey = M
+
+flash-search-address-bar-behavior-heading =
+    .label = Address bar behavior
+
+flash-search-click-selects-all-toggle =
+    .label = Select all text when clicking the address bar or search bar
+
+flash-search-double-click-selects-all-toggle =
+    .label = Select all text when double-clicking the address bar or search bar
+
+flash-search-suggestions-proxy-option =
+    .label = Route search terms through the Flash privacy proxy
+    .description = When off, suggestions are fetched directly from the search engine.
+
+flash-search-disable-ai-option =
+    .label = Disable AI features in search results
+    .description = Opts out of AI features in engines that allow disabling them.

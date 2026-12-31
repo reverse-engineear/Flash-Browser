@@ -1,0 +1,19 @@
+[DEFAULT]
+support-files = ["head.js", "icloud_passwords_test_utils.js"]
+
+["browser_flash_appearance.js"]
+
+["browser_flash_chrome_styles.js"]
+
+["browser_flash_data_collection.js"]
+
+["browser_flash_feeds.js"]
+
+["browser_flash_icloud_passwords.js"]
+
+["browser_flash_settings_registration.js"]
+support-files = ["file_my_filters.sjs"]
+
+["browser_flash_tabs.js"]
+
+["browser_flash_ultra_dns.js"]

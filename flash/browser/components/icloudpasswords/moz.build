@@ -1,0 +1,22 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+EXTRA_JS_MODULES += [
+    "ApplePasswordCrypto.sys.mjs",
+    "ApplePasswordManager.sys.mjs",
+    "FlashICloudAboutLoginsChild.sys.mjs",
+    "FlashICloudAboutLoginsParent.sys.mjs",
+    "ICloudLoginManagerChild.sys.mjs",
+    "ICloudLoginManagerParent.sys.mjs",
+    "ICloudPasswords.sys.mjs",
+    "ICloudPasswordsIntegration.sys.mjs",
+    "ICloudPasswordsPrompter.sys.mjs",
+    "ICloudPasswordsSetup.sys.mjs",
+    "ICloudPasswordsSetupChild.sys.mjs",
+    "ICloudPasswordsSetupParent.sys.mjs",
+]
+
+JAR_MANIFESTS += ["jar.mn"]
+XPCSHELL_TESTS_MANIFESTS += ["tests/unit/xpcshell.toml"]
+BROWSER_CHROME_MANIFESTS += ["tests/browser/browser.toml"]

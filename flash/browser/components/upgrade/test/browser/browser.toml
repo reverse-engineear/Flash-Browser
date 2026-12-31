@@ -1,0 +1,6 @@
+[DEFAULT]
+tags = "flash_upgrade"
+
+["browser_browserGlue_upgradeDialog_trigger.js"]
+
+["browser_flash_new_profile_defaults.js"]

@@ -1,0 +1,16 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+browser.jar:
+%   content browser %content/browser/ contentaccessible=yes
+    content/browser/flash/onboarding/onboarding.html                 (content/onboarding.html)
+    content/browser/flash/onboarding/onboarding.css                  (content/onboarding.css)
+    content/browser/flash/onboarding/onboarding.mjs                  (content/onboarding.mjs)
+    content/browser/flash/onboarding/browser-layout-horizontal.svg   (browser-layout-horizontal.svg)
+    content/browser/flash/onboarding/browser-layout-vertical.svg     (browser-layout-vertical.svg)
+    content/browser/flash/onboarding/browser-layout-tree.svg         (browser-layout-tree.svg)
+    content/browser/flash/onboarding/browser-tabs-topabove.svg       (browser-tabs-topabove.svg)
+    content/browser/flash/onboarding/browser-tabs-topbelow.svg       (browser-tabs-topbelow.svg)
+    content/browser/flash/onboarding/browser-tabs-bottomabove.svg    (browser-tabs-bottomabove.svg)
+    content/browser/flash/onboarding/browser-tabs-bottombelow.svg    (browser-tabs-bottombelow.svg)

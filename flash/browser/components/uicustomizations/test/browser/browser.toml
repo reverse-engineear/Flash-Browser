@@ -1,0 +1,4 @@
+[DEFAULT]
+tags = "flash_uicustomizations"
+
+["browser_uicustomizations.js"]

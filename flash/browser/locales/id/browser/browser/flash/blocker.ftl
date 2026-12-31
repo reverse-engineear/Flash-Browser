@@ -1,0 +1,235 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+flash-blocker-intro-description = Memblokir iklan, skrip pelacak, dan permintaan yang tidak diinginkan untuk pemuatan halaman yang lebih cepat dan lebih sedikit gangguan.
+flash-blocker-setting-on =
+    .label = Aktif
+flash-blocker-setting-on-description = Flash memblokir hal berikut:
+flash-blocker-setting-off =
+    .label = Nonaktif
+flash-blocker-setting-off-description = Tidak ada iklan atau pelacak yang diblokir oleh Flash. Ekstensi pihak ketiga masih dapat memblokir konten secara mandiri.
+flash-blocker-dropdown-label =
+    .value = Iklan mitra pencarian:
+flash-blocker-dropdown-option-partner-exception =
+    .label = Izinkan di mitra pencarian Flash
+flash-blocker-dropdown-option-block-everything =
+    .label = Larang di mitra pencarian Flash
+flash-blocker-manage-filter-lists =
+    .label = Kelola Daftar Filter…
+flash-blocker-filter-lists-window =
+    .title = Daftar filter pemblokir iklan
+flash-blocker-filter-lists-dialog =
+    .buttonlabelaccept = Simpan Perubahan
+    .buttonaccesskeyaccept = S
+flash-blocker-filter-lists-description =
+    .value = Pilih daftar filter mana yang aktif.
+flash-blocker-filter-lists-active-count =
+    .value = { $activeCount } aktif dari { $totalCount }
+flash-blocker-filter-lists-column-enabled =
+    .label = Diaktifkan
+flash-blocker-filter-lists-column-name =
+    .label = Daftar Filter
+flash-blocker-filter-lists-column-category =
+    .label = Kategori
+flash-blocker-filter-lists-enable =
+    .label = Aktifkan
+flash-blocker-filter-lists-disable =
+    .label = Nonaktifkan
+flash-blocker-extension-detected = Flash kini memiliki pemblokir iklan bawaan. Anda dapat meninjau pengaturan di setelan.
+flash-blocker-extension-detected-learn-more =
+    .label = Pelajari lebih lanjut
+flash-blocker-extension-detected-dismiss =
+    .label = Jangan tampilkan lagi
+flash-blocker-extension-install-warning = Flash sudah memiliki pemblokir iklan bawaan. Menjalankan dua pemblokir iklan dapat menyebabkan halaman rusak atau memuat dengan lambat.
+flash-blocker-extension-install-got-it =
+    .label = Mengerti
+flash-blocker-extension-install-learn-more =
+    .label = Pelajari lebih lanjut
+flash-blocker-third-party-notice-description = { $extensionName } juga memblokir iklan. Menjalankan dua pemblokir iklan dapat menimbulkan masalah.
+flash-blocker-filter-lists-category-core = Baku
+flash-blocker-filter-lists-category-privacy = Privasi
+flash-blocker-filter-lists-category-annoyances = Gangguan
+flash-blocker-filter-lists-category-optional = Opsional
+flash-blocker-filter-lists-category-regional = Regional
+flash-blocker-filter-lists-empty-state = Tidak ada daftar filter yang tersedia.
+flash-blocker-extension-fallback-name-this = ekstensi ini
+flash-blocker-extension-fallback-name-your = ekstensi Anda
+flash-blocker-spotlight-title = Flash kini menyertakan pemblokiran iklan
+flash-blocker-spotlight-subtitle = Kami mendeteksi Anda telah memasang { $extensionName }. Flash kini memiliki pemblokir iklan sendiri. Menggunakannya membantu mendukung Flash, tetapi keputusan ada di tangan Anda.
+flash-blocker-spotlight-primary-button = Pertahankan pengaturan saya saat ini
+flash-blocker-spotlight-secondary-button = Tinjau pengaturan
+flash-blocker-prompt-title = Pemblokiran iklan Flash
+flash-blocker-reenable-conflict-message = Menjalankan pemblokiran iklan Flash dan "{ $extensionName }" secara bersamaan dapat menyebabkan halaman rusak. Mana yang ingin Anda pertahankan?
+flash-blocker-reenable-use-built-in = Gunakan pemblokir bawaan
+flash-blocker-reenable-keep-extension = Tetap gunakan pemblokir ekstensi
+flash-blocker-extension-install-manage-settings = Anda dapat mengelola pemblokiran iklan di Pengaturan > Privasi & Keamanan.
+flash-blocker-extension-install-anyway = Pasang saja
+flash-blocker-extension-install-keep-built-in = Tetap gunakan pemblokir bawaan
+flash-blocked-page-title = Flash memblokir halaman ini
+flash-blocked-page-heading = Flash memblokir halaman ini
+flash-blocked-page-description = Halaman ini diblokir oleh aturan filter pemblokiran iklan.
+flash-blocked-page-details =
+    .aria-label = Detail halaman yang diblokir
+flash-blocked-page-blocked-url-label = URL yang diblokir
+flash-blocked-page-matched-rule-label = Aturan yang cocok
+flash-blocked-page-unavailable = Tidak tersedia
+flash-blocked-page-hint = "Muat tetap" akan mengizinkan situs ini untuk sementara hingga sesi Anda berakhir.
+flash-blocked-page-go-back = Kembali
+flash-blocked-page-load-anyway = Muat saja
+flash-blocker-header = Pemblokiran Iklan
+flash-blocker-toolbar-button =
+    .label = Pemblokiran iklan
+    .tooltiptext = Pemblokiran iklan
+flash-blocker-panel-not-available = Tidak tersedia di halaman ini
+flash-blocker-panel-toggle =
+    .label = Pemblokiran iklan di situs ini
+    .description = Blokir iklan dan pelacak di situs ini.
+flash-blocker-panel-disabled = Pemblokiran iklan nonaktif
+flash-blocker-panel-site-excepted = Iklan diizinkan di situs ini
+flash-blocker-panel-partner-allowed = Iklan diizinkan untuk mitra penelusuran
+flash-blocker-stats =
+    { $count ->
+        [one] { $count } iklan diblokir di situs ini
+       *[other] { $count } iklan diblokir di situs ini
+    }
+flash-blocker-panel-settings-button = Pengaturan pemblokiran iklan
+flash-blocker-show-badge-pref =
+    .label = Tampilkan jumlah yang diblokir pada tombol bilah alat
+flash-blocker-custom-filter-lists =
+    .label = Daftar Filter Kustom…
+flash-blocker-filter-lists-search =
+    .placeholder = Cari daftar filter…
+flash-blocker-filter-lists-refresh-now =
+    .label = Perbarui Sekarang
+flash-blocker-filter-lists-last-updated = Diperbarui { $date }
+flash-blocker-filter-lists-never-updated =
+    .value = Belum diperbarui
+flash-blocker-custom-filter-lists-window =
+    .title = Daftar Filter Kustom
+flash-blocker-custom-filter-lists-dialog =
+    .buttonlabelaccept = Simpan Perubahan
+    .buttonaccesskeyaccept = S
+flash-blocker-custom-filter-lists-description = Tambahkan URL daftar filter kustom. Daftar akan diambil dan diterapkan bersama filter bawaan.
+flash-blocker-filter-lists-custom-heading =
+    .value = Daftar Filter Kustom
+flash-blocker-filter-lists-custom-input =
+    .placeholder = Masukkan URL daftar filter…
+flash-blocker-filter-lists-custom-url-label =
+    .value = URL daftar filter
+flash-blocker-filter-lists-custom-col =
+    .label = URL
+flash-blocker-filter-lists-custom-add =
+    .label = Tambah
+flash-blocker-filter-lists-custom-remove =
+    .label = Hapus
+flash-blocker-filter-lists-custom-remove-all =
+    .label = Hapus Semua
+flash-blocker-filter-lists-custom-empty =
+    .value = Tidak ada daftar filter kustom yang ditambahkan.
+flash-blocker-setting-on-summary = Memblokir iklan dan pelacak dengan dampak minimal pada pemuatan halaman.
+flash-blocker-blocks-ads = Iklan dan permintaan jaringan iklan
+flash-blocker-blocks-tracking = Skrip dan piksel pelacak
+flash-blocker-blocks-annoyances = Popup dan hamparan yang mengganggu (dengan daftar gangguan diaktifkan)
+flash-blocker-partner-funding-title = Dukung pengembangan Flash
+flash-blocker-partner-funding-description = Flash gratis, sumber terbuka, dan independen. Mengizinkan iklan di halaman mitra pencarian adalah cara Flash mendanai pengembangan dan infrastruktur. Anda dapat mematikannya kapan saja, tetapi membiarkannya aktif adalah cara termudah untuk mendukung proyek ini.
+permissions-exceptions-flash-blocker-window2 =
+    .title = Pengecualian untuk Pemblokiran Iklan
+    .style = { permissions-window2.style }
+permissions-exceptions-manage-flash-blocker-desc = Anda dapat menentukan situs web mana yang pemblokiran iklannya dinonaktifkan. Ketik alamat lengkap situs yang ingin Anda kelola lalu klik Tambah Pengecualian.
+flash-blocker-filter-lists-next-refresh =
+    .value = Pembaruan berikutnya: { $date }
+flash-blocker-filter-lists-next-refresh-unknown =
+    .value = Pembaruan berikutnya: tidak diketahui
+flash-blocker-custom-filters =
+    .label = Filter Saya…
+flash-blocker-custom-filters-window =
+    .title = Filter Saya
+flash-blocker-custom-filters-dialog =
+    .buttonlabelaccept = Simpan Perubahan
+    .buttonaccesskeyaccept = S
+flash-blocker-custom-filters-description = Tambahkan aturan pemblokiran iklan Anda sendiri. Aturan ini menggunakan sintaksis filter uBlock Origin standar dan diterapkan bersama daftar filter yang Anda aktifkan.
+flash-blocker-custom-filters-empty =
+    .value = Tidak ada filter kustom.
+flash-blocker-custom-filters-status =
+    { $count ->
+        [0] Tidak ada filter kustom.
+        [one] 1 filter kustom.
+       *[other] { $count } filter kustom.
+    }
+flash-blocker-custom-filters-status-unsaved = Perubahan belum disimpan.
+flash-blocker-custom-filters-import =
+    .label = Impor…
+flash-blocker-custom-filters-export =
+    .label = Ekspor…
+flash-blocker-custom-filters-load-error-title = Gagal memuat
+flash-blocker-custom-filters-load-error = Filter kustom tidak dapat dimuat.
+flash-blocker-custom-filters-save-error-title = Gagal menyimpan
+flash-blocker-custom-filters-save-error = Filter kustom tidak dapat disimpan.
+flash-blocker-custom-filters-import-error-title = Gagal mengimpor
+flash-blocker-custom-filters-import-error = File yang dipilih tidak dapat diimpor.
+flash-blocker-custom-filters-export-error-title = Gagal mengekspor
+flash-blocker-custom-filters-export-error = Filter kustom tidak dapat diekspor.
+flash-blocker-custom-filters-import-picker-title = Impor filter kustom
+flash-blocker-custom-filters-export-picker-title = Ekspor filter kustom
+flash-blocker-custom-filters-import-replace-title = Ganti filter saat ini?
+flash-blocker-custom-filters-import-replace-message = Mengimpor akan mengganti semua konten yang saat ini ada di editor.
+flash-blocker-panel-hero-count = { $count } diblokir
+flash-blocker-panel-hero-paused = Dijeda
+flash-blocker-panel-hero-subtitle = di { $host }
+flash-blocker-panel-category-ads = Iklan
+flash-blocker-panel-category-trackers = Pelacak
+flash-blocker-panel-category-popups = Pop-up
+flash-blocker-panel-see-all = Lihat semua yang diblokir
+flash-blocker-panel-toggle2 =
+    .label = Blokir iklan di situs ini
+flash-blocker-panel-paused-card = Situs ini ada di daftar izin Anda. Iklan, pop-up, dan pelacak dapat dimuat hingga Anda mengaktifkan kembali pemblokiran.
+flash-blocker-panel-allowlist = Kelola daftar izin
+flash-blocker-panel-allowlist-count =
+    { $count ->
+        [one] { $count } situs
+       *[other] { $count } situs
+    }
+flash-blocker-panel-footer-stats = <b data-l10n-name="total">{ $count }</b> diblokir sepanjang waktu · { $size } dihemat
+flash-blocker-panel-footer-settings = Pengaturan
+flash-blocker-panel-back =
+    .aria-label = Kembali
+flash-blocker-panel-detail-title = Diblokir di halaman ini
+flash-blocker-panel-detail-section-ads = Periklanan
+flash-blocker-panel-detail-section-trackers = Pelacak
+flash-blocker-panel-detail-section-popups = Pop-up
+flash-blocker-panel-detail-popup-note =
+    { $count ->
+        [one] { $count } jendela pop-up diblokir secara otomatis.
+       *[other] { $count } jendela pop-up diblokir secara otomatis.
+    }
+flash-blocker-panel-allow-domain = Izinkan
+    .aria-label = Izinkan { $domain }
+flash-blocker-panel-domain-count = ×{ $count }
+pane-flash-blocker-title = Pemblokiran Iklan
+    .title = { pane-flash-blocker-title }
+flash-blocker-pane-header =
+    .heading = Pemblokiran Iklan
+flash-blocker-group =
+    .label = Pemblokiran iklan
+    .description = Memblokir iklan, skrip pelacakan, dan permintaan tidak diinginkan lainnya untuk memuat halaman lebih cepat dan mengurangi gangguan.
+flash-blocker-enabled-toggle =
+    .label = Blokir iklan dan pelacak
+    .description = Memblokir iklan dan pelacak dengan dampak minimal terhadap pemuatan halaman.
+flash-blocker-extension-notice =
+    .message = { $extensionName } juga memblokir iklan. Menjalankan dua pemblokir iklan dapat menyebabkan masalah.
+flash-blocker-partner-select =
+    .label = Iklan mitra pencarian
+    .description = Flash bersifat gratis, open source, dan independen. Mengizinkan iklan pada halaman mitra pencarian adalah cara Flash mendanai pengembangan dan infrastruktur. Anda dapat menonaktifkannya kapan saja, tetapi mengaktifkannya adalah cara termudah untuk mendukung proyek ini.
+flash-blocker-lists-group =
+    .label = Daftar filter
+flash-blocker-manage-lists-button =
+    .label = Kelola daftar filter
+flash-blocker-custom-lists-button =
+    .label = Daftar filter kustom
+flash-blocker-my-filters-button =
+    .label = Filter saya
+flash-blocker-exceptions-group =
+    .label = Pengecualian
+flash-blocker-exceptions-button =
+    .label = Kelola pengecualian

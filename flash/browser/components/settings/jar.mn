@@ -1,0 +1,18 @@
+browser.jar:
+%   content browser %content/browser/ contentaccessible=yes
+    content/browser/flash/settings/FlashSettingsPanes.mjs          (FlashSettingsPanes.mjs)
+    content/browser/flash/settings/flashAdBlocking.mjs             (flashAdBlocking.mjs)
+    content/browser/flash/settings/flashAppearance.mjs             (flashAppearance.mjs)
+    content/browser/flash/settings/flashAppearance.css             (flashAppearance.css)
+    content/browser/flash/settings/flashAppearanceOptions.mjs      (flashAppearanceOptions.mjs)
+    content/browser/flash/settings/previews/                          (previews/*.svg)
+    content/browser/flash/settings/flashDataCollection.mjs         (flashDataCollection.mjs)
+    content/browser/flash/settings/flashDns.mjs                    (flashDns.mjs)
+    content/browser/flash/settings/flashFeeds.mjs                  (flashFeeds.mjs)
+    content/browser/flash/settings/flashHome.mjs                   (flashHome.mjs)
+    content/browser/flash/settings/ICloudPasswordsUI.mjs              (ICloudPasswordsUI.mjs)
+    content/browser/flash/settings/flashICloudPasswords.mjs         (flashICloudPasswords.mjs)
+    content/browser/flash/settings/flashPrivacy.mjs                (flashPrivacy.mjs)
+    content/browser/flash/settings/flashSearch.mjs                 (flashSearch.mjs)
+    content/browser/flash/settings/flashTabs.mjs                   (flashTabs.mjs)
+    content/browser/flash/settings/flashUpdates.mjs                (flashUpdates.mjs)

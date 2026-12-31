@@ -1,0 +1,198 @@
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+/* Flash styling for the major upgrade dialog rendered in spotlight.html.
+ * The multistage renderer and its stock styles come from aboutwelcome; this
+ * sheet only adds the Flash tiles and screen sizing. */
+
+@import url("chrome://browser/content/flash/fonts/fonts.css");
+
+.onboardingContainer {
+  --flash-card-background-color: var(--background-color-box);
+  --flash-card-text-color: var(--text-color);
+  --flash-card-hover-background-color: var(--button-background-color-hover);
+  --flash-card-hover-text-color: var(--button-text-color-hover);
+  --flash-card-disabled-background-color: var(--button-background-color-disabled);
+  --flash-card-disabled-border-color: var(--button-border-color-disabled);
+  --flash-card-disabled-text-color: var(--button-text-color-disabled);
+
+  /* The brand font renders headings, as on the website. */
+  .welcome-text h1 {
+    font-family: Archivo, system-ui, sans-serif;
+  }
+
+  .tiles-single-select-container:has(.flash-style),
+  .tiles-single-select-container:has(.flash-tab-layout) {
+    align-items: stretch;
+    width: 100%;
+    margin: 0;
+
+    > div {
+      min-width: 0;
+      width: 100%;
+    }
+  }
+
+  .tiles-single-select-section.flash-style {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    box-sizing: border-box;
+    width: 100%;
+    /* stylelint-disable-next-line stylelint-plugin-mozilla/use-design-tokens -- no size token this large */
+    max-width: 620px;
+    gap: var(--space-medium);
+    margin: 0;
+    padding: 0;
+
+    .select-item {
+      min-width: 0;
+      box-sizing: border-box;
+      overflow: hidden;
+      padding: var(--space-small);
+
+      .icon {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 340 / 72;
+        border-radius: var(--border-radius-medium);
+        z-index: 0;
+      }
+
+      .label-text {
+        justify-content: center;
+        margin: var(--space-small) 0 0;
+        font-weight: var(--font-weight-bold);
+      }
+
+      .body-text {
+        display: none;
+      }
+    }
+  }
+
+  .tiles-single-select-section.flash-tab-layout {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    box-sizing: border-box;
+    width: 100%;
+    /* stylelint-disable-next-line stylelint-plugin-mozilla/use-design-tokens -- no size token this large */
+    max-width: 720px;
+    gap: var(--space-medium);
+    margin: 0;
+    padding: 0;
+
+    .select-item {
+      min-width: 0;
+      box-sizing: border-box;
+      overflow: hidden;
+      padding: var(--space-small);
+
+      .icon {
+        width: 100%;
+        /* stylelint-disable-next-line stylelint-plugin-mozilla/use-design-tokens -- no size token this large */
+        height: 90px;
+        border-radius: var(--border-radius-medium);
+        z-index: 0;
+      }
+
+      .label-text {
+        justify-content: center;
+        margin: var(--space-small) 0 0;
+        font-weight: var(--font-weight-bold);
+        text-align: center;
+      }
+
+      .body-text {
+        display: none;
+      }
+    }
+  }
+
+  .tiles-single-select-section.flash-style,
+  .tiles-single-select-section.flash-tab-layout {
+    .select-item {
+      border-color: currentColor;
+      background-color: var(--flash-card-background-color);
+      color: var(--flash-card-text-color);
+
+      &:hover {
+        border-color: currentColor;
+        background-color: var(--flash-card-hover-background-color);
+        color: var(--flash-card-hover-text-color);
+      }
+
+      &:has(.selected),
+      &:has(.input:checked) {
+        border: 3px solid currentColor;
+      }
+
+      &:has(.input:focus) {
+        outline: none;
+      }
+
+      &:has(.input:focus-visible) {
+        outline: var(--focus-outline);
+        outline-offset: var(--focus-outline-offset);
+      }
+
+      &:has(.input:disabled) {
+        border: 1px solid var(--flash-card-disabled-border-color);
+        background-color: var(--flash-card-disabled-background-color);
+        color: var(--flash-card-disabled-text-color);
+        cursor: default;
+      }
+
+      &:has(.input:disabled:checked) {
+        border-width: 3px;
+      }
+    }
+  }
+
+  [class*="FLASH_153_UPGRADE_"] {
+    overflow: auto;
+
+    .section-main {
+      max-width: 100%;
+    }
+  }
+
+  .FLASH_153_UPGRADE_APPEARANCE,
+  .FLASH_153_UPGRADE_TABS {
+    .main-content-inner {
+      box-sizing: border-box;
+      padding-inline: var(--space-xxlarge);
+    }
+
+    .welcome-text {
+      margin-block-end: var(--space-large);
+    }
+
+    .tiles-single-select-container {
+      margin-block: var(--space-large);
+    }
+  }
+
+  @media only screen and (width <= 500px) {
+    [class*="FLASH_153_UPGRADE_"] {
+      min-width: 0;
+      width: 100%;
+    }
+
+    .FLASH_153_UPGRADE_APPEARANCE {
+      .main-content-inner {
+        padding-inline: var(--space-large);
+      }
+
+      .tiles-single-select-section.flash-style {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .FLASH_153_UPGRADE_TABS {
+      .tiles-single-select-section.flash-tab-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+}

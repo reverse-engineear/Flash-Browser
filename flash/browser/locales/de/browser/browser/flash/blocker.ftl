@@ -1,0 +1,235 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+flash-blocker-filter-lists-column-name =
+    .label = Filterliste
+flash-blocker-filter-lists-column-category =
+    .label = Kategorie
+flash-blocker-filter-lists-enable =
+    .label = Aktivieren
+flash-blocker-filter-lists-disable =
+    .label = Deaktivieren
+flash-blocker-filter-lists-column-enabled =
+    .label = Aktiviert
+flash-blocker-setting-off =
+    .label = Aus
+flash-blocker-header = Werbeblocker
+flash-blocker-setting-on =
+    .label = Ein
+flash-blocker-dropdown-option-block-everything =
+    .label = Bei Flash-Suchpartnern deaktivieren
+flash-blocker-manage-filter-lists =
+    .label = Filterlisten verwalten…
+flash-blocker-filter-lists-window =
+    .title = Filterlisten für Werbeblocker
+flash-blocker-filter-lists-dialog =
+    .buttonlabelaccept = Änderungen speichern
+    .buttonaccesskeyaccept = s
+flash-blocker-extension-install-learn-more =
+    .label = Mehr erfahren
+flash-blocker-extension-detected-learn-more =
+    .label = Mehr erfahren
+flash-blocker-extension-detected-dismiss =
+    .label = Nicht erneut anzeigen
+flash-blocker-extension-install-got-it =
+    .label = Verstanden
+flash-blocker-filter-lists-category-core = Standard
+flash-blocker-filter-lists-category-privacy = Datenschutz
+flash-blocker-filter-lists-category-optional = Optional
+flash-blocker-filter-lists-category-regional = Regional
+flash-blocked-page-blocked-url-label = Blockierte URL
+flash-blocked-page-unavailable = Nicht verfügbar
+flash-blocked-page-go-back = Zurückgehen
+flash-blocked-page-load-anyway = Trotzdem laden
+flash-blocker-intro-description = Blockiert Werbung, Tracking-Skripte und andere unerwünschte Anfragen, um Seiten schneller zu laden und Ablenkungen zu vermeiden.
+flash-blocker-setting-off-description = Flash blockiert weder Werbung noch Tracker. Erweiterungen von Drittanbietern können Inhalte weiterhin eigenständig blockieren.
+flash-blocker-filter-lists-active-count =
+    .value = { $activeCount } von { $totalCount } aktiv
+flash-blocker-dropdown-option-partner-exception =
+    .label = Bei Flash-Suchpartnern zulassen
+flash-blocker-dropdown-label =
+    .value = Werbung von Suchpartnern:
+flash-blocker-filter-lists-category-annoyances = Belästigungen
+flash-blocker-extension-fallback-name-this = diese Erweiterung
+flash-blocker-extension-fallback-name-your = Ihre Erweiterung
+flash-blocker-spotlight-title = Flash verfügt nun über einen Werbeblocker
+flash-blocker-spotlight-primary-button = Meine aktuelle Konfiguration beibehalten
+flash-blocker-filter-lists-empty-state = Es sind keine Filterlisten verfügbar.
+flash-blocker-filter-lists-description =
+    .value = Wählen Sie aus, welche Filterlisten aktiv sein sollen.
+flash-blocker-third-party-notice-description = { $extensionName } blockiert ebenfalls Werbung. Der gleichzeitige Einsatz von zwei Werbeblockern kann zu Problemen führen.
+flash-blocker-prompt-title = Werbeblocker für Flash
+flash-blocker-reenable-conflict-message = Wenn sowohl der Werbeblocker von Flash als auch „{ $extensionName }“ aktiv sind, kann es zu Darstellungsfehlern auf Webseiten kommen. Was möchten Sie beibehalten?
+flash-blocker-reenable-use-built-in = Integrierten Blocker verwenden
+flash-blocker-spotlight-secondary-button = Einstellungen überprüfen
+flash-blocker-reenable-keep-extension = Erweiterungsblocker beibehalten
+flash-blocker-extension-install-anyway = Trotzdem installieren
+flash-blocker-extension-install-keep-built-in = Den integrierten Blocker weiterhin verwenden
+flash-blocked-page-title = Flash hat diese Seite blockiert
+flash-blocked-page-heading = Flash hat diese Seite blockiert
+flash-blocked-page-details =
+    .aria-label = Details zur blockierten Seite
+flash-blocked-page-matched-rule-label = Übereinstimmende Regel
+flash-blocked-page-hint = Mit „Trotzdem laden“ wird diese Website für den Rest Ihrer Sitzung vorübergehend zugelassen.
+flash-blocked-page-description = Diese Seite wurde durch eine Regel des Werbeblockers blockiert.
+flash-blocker-setting-on-description = Flash blockiert Folgendes:
+flash-blocker-extension-detected = Flash verfügt nun über einen integrierten Werbeblocker. Sie können Ihre Einstellungen in den Einstellungen überprüfen.
+flash-blocker-extension-install-warning = Flash verfügt bereits über einen integrierten Werbeblocker. Der gleichzeitige Einsatz von zwei Werbeblockern kann dazu führen, dass Webseiten nicht richtig angezeigt werden oder nur langsam geladen werden.
+flash-blocker-spotlight-subtitle = Wir haben festgestellt, dass Sie { $extensionName } installiert haben. Flash verfügt nun über einen eigenen Werbeblocker. Wenn Sie diesen nutzen, unterstützen Sie Flash. Die Entscheidung liegt jedoch ganz bei Ihnen.
+flash-blocker-extension-install-manage-settings = Den Werbeblocker können Sie unter „Einstellungen“ > „Datenschutz & Sicherheit“ verwalten.
+flash-blocker-panel-disabled = Werbeblocker ist deaktiviert
+flash-blocker-panel-site-excepted = Werbung ist auf dieser Website erlaubt
+flash-blocker-panel-partner-allowed = Für Suchpartner ist Werbung erlaubt
+flash-blocker-panel-not-available = Auf dieser Seite nicht verfügbar
+flash-blocker-panel-toggle =
+    .label = Werbeblocker auf dieser Website
+    .description = Werbung und Tracker auf dieser Website blockieren.
+flash-blocker-toolbar-button =
+    .label = Werbeblocker
+    .tooltiptext = Werbeblocker
+flash-blocker-stats =
+    { $count ->
+        [eine] { $count } Werbung auf dieser Website blockiert
+       *[andere] { $count } Werbung auf dieser Website blockiert
+    }
+flash-blocker-panel-settings-button = Einstellungen für Werbeblocker
+flash-blocker-show-badge-pref =
+    .label = Anzahl der blockierten Elemente auf der Symbolleisten-Schaltfläche anzeigen
+flash-blocker-custom-filter-lists =
+    .label = Benutzerdefinierte Filterlisten…
+flash-blocker-filter-lists-search =
+    .placeholder = Filterlisten suchen…
+flash-blocker-filter-lists-refresh-now =
+    .label = Jetzt aktualisieren
+flash-blocker-filter-lists-last-updated = Aktualisiert am { $date }
+flash-blocker-filter-lists-never-updated =
+    .value = Noch nicht aktualisiert
+flash-blocker-custom-filter-lists-window =
+    .title = Benutzerdefinierte Filterlisten
+flash-blocker-custom-filter-lists-dialog =
+    .buttonlabelaccept = Änderungen speichern
+    .buttonaccesskeyaccept = s
+flash-blocker-custom-filter-lists-description = Fügen Sie URLs für benutzerdefinierte Filterlisten hinzu. Die Listen werden abgerufen und zusätzlich zu den integrierten Filtern angewendet.
+flash-blocker-filter-lists-custom-heading =
+    .value = Benutzerdefinierte Filterlisten
+flash-blocker-filter-lists-custom-input =
+    .placeholder = Geben Sie die URL der Filterliste ein…
+flash-blocker-filter-lists-custom-url-label =
+    .value = URL der Filterliste
+flash-blocker-filter-lists-custom-col =
+    .label = URL
+flash-blocker-filter-lists-custom-add =
+    .label = Hinzufügen
+flash-blocker-filter-lists-custom-remove =
+    .label = Entfernen
+flash-blocker-filter-lists-custom-remove-all =
+    .label = Alle entfernen
+flash-blocker-filter-lists-custom-empty =
+    .value = Es wurden keine benutzerdefinierten Filterlisten hinzugefügt.
+flash-blocker-setting-on-summary = Blockiert Werbung und Tracker, ohne das Laden der Seite nennenswert zu beeinträchtigen.
+flash-blocker-blocks-ads = Werbung und Anfragen von Werbenetzwerken
+flash-blocker-blocks-tracking = Tracking-Skripte und Pixel
+flash-blocker-blocks-annoyances = Lästige Pop-ups und Einblendungen (bei aktivierten Sperrlisten)
+flash-blocker-partner-funding-title = Unterstützen Sie die Entwicklung von Flash
+flash-blocker-partner-funding-description = Flash ist kostenlos, Open Source und unabhängig. Durch die Anzeige von Werbung auf den Seiten unserer Suchpartner finanziert Flash die Entwicklung und die Infrastruktur. Sie können dies jederzeit deaktivieren, doch es eingeschaltet zu lassen, ist der einfachste Weg, das Projekt zu unterstützen.
+flash-blocker-custom-filters =
+    .label = Meine Filter…
+flash-blocker-custom-filters-window =
+    .title = Meine Filter
+flash-blocker-custom-filters-dialog =
+    .buttonlabelaccept = Änderungen speichern
+    .buttonaccesskeyaccept = s
+flash-blocker-custom-filters-description = Fügen Sie eigene Regeln zum Blockieren von Werbung hinzu. Diese verwenden die Standard-Filtersyntax von uBlock Origin und werden zusätzlich zu Ihren aktivierten Filterlisten angewendet.
+flash-blocker-custom-filters-empty =
+    .value = Keine benutzerdefinierten Filter.
+flash-blocker-custom-filters-status =
+    { $count ->
+        [0] Keine benutzerdefinierten Filter.
+        [one] 1 benutzerdefinierter Filter.
+       *[other] { $count } benutzerdefinierte Filter.
+    }
+flash-blocker-custom-filters-status-unsaved = Nicht gespeicherte Änderungen.
+flash-blocker-custom-filters-import =
+    .label = Importieren…
+flash-blocker-custom-filters-export =
+    .label = Exportieren…
+flash-blocker-custom-filters-load-error-title = Laden fehlgeschlagen
+flash-blocker-custom-filters-load-error = Benutzerdefinierte Filter konnten nicht geladen werden.
+flash-blocker-custom-filters-save-error-title = Speichern fehlgeschlagen
+flash-blocker-custom-filters-save-error = Benutzerdefinierte Filter konnten nicht gespeichert werden.
+flash-blocker-custom-filters-import-error-title = Import fehlgeschlagen
+flash-blocker-custom-filters-import-error = Die ausgewählte Datei konnte nicht importiert werden.
+flash-blocker-custom-filters-export-error-title = Export fehlgeschlagen
+flash-blocker-custom-filters-export-error = Benutzerdefinierte Filter konnten nicht exportiert werden.
+flash-blocker-custom-filters-import-picker-title = Benutzerdefinierte Filter importieren
+flash-blocker-custom-filters-export-picker-title = Benutzerdefinierte Filter exportieren
+flash-blocker-custom-filters-import-replace-title = Die aktuellen Filter austauschen?
+flash-blocker-custom-filters-import-replace-message = Durch den Import wird der gesamte derzeit im Editor angezeigte Inhalt überschrieben.
+permissions-exceptions-flash-blocker-window2 =
+    .title = Ausnahmen für Werbeblocker
+    .style = { permissions-window2.style }
+permissions-exceptions-manage-flash-blocker-desc = Sie können festlegen, auf welchen Websites der Werbeblocker deaktiviert werden soll. Geben Sie die genaue Adresse der Website ein, die Sie verwalten möchten, und klicken Sie dann auf „Ausnahme hinzufügen“.
+flash-blocker-filter-lists-next-refresh =
+    .value = Nächste Aktualisierung: { $date }
+flash-blocker-filter-lists-next-refresh-unknown =
+    .value = Nächste Aktualisierung: unbekannt
+pane-flash-blocker-title = Werbeblocker
+    .title = { pane-flash-blocker-title }
+flash-blocker-pane-header =
+    .heading = Werbeblocker
+flash-blocker-lists-group =
+    .label = Filterlisten
+flash-blocker-manage-lists-button =
+    .label = Filterlisten verwalten
+flash-blocker-custom-lists-button =
+    .label = Benutzerdefinierte Filterlisten
+flash-blocker-my-filters-button =
+    .label = Meine Filter
+flash-blocker-exceptions-group =
+    .label = Ausnahmen
+flash-blocker-exceptions-button =
+    .label = Ausnahmen verwalten
+flash-blocker-group =
+    .label = Werbeblocker
+    .description = Blockiert Werbung, Tracking-Skripte und andere unerwünschte Anfragen, um Seiten schneller zu laden und Ablenkungen zu vermeiden.
+flash-blocker-enabled-toggle =
+    .label = Werbung und Tracker blockieren
+    .description = Blockiert Werbung und Tracker, ohne das Laden der Seite nennenswert zu beeinträchtigen.
+flash-blocker-extension-notice =
+    .message = { $extensionName } blockiert ebenfalls Werbung. Der gleichzeitige Einsatz von zwei Werbeblockern kann zu Problemen führen.
+flash-blocker-partner-select =
+    .label = Werbung von Suchpartnern
+    .description = Flash ist kostenlos, Open Source und unabhängig. Durch die Anzeige von Werbung auf den Seiten unserer Suchpartner finanziert Flash die Entwicklung und die Infrastruktur. Sie können dies jederzeit deaktivieren, doch es eingeschaltet zu lassen, ist der einfachste Weg, das Projekt zu unterstützen.
+flash-blocker-panel-hero-paused = Pausiert
+flash-blocker-panel-hero-subtitle = auf { $host }
+flash-blocker-panel-category-ads = Werbung
+flash-blocker-panel-category-trackers = Tracker
+flash-blocker-panel-category-popups = Pop-ups
+flash-blocker-panel-hero-count = { $count } blockiert
+flash-blocker-panel-see-all = Alles als blockiert anzeigen
+flash-blocker-panel-toggle2 =
+    .label = Werbung auf dieser Website blockieren
+flash-blocker-panel-footer-settings = Einstellungen
+flash-blocker-panel-back =
+    .aria-label = Zurück
+flash-blocker-panel-detail-title = Auf dieser Seite blockiert
+flash-blocker-panel-detail-section-ads = Werbung
+flash-blocker-panel-detail-section-trackers = Tracker
+flash-blocker-panel-detail-section-popups = Pop-ups
+flash-blocker-panel-allow-domain = Erlauben
+    .aria-label = { $domain } erlauben
+flash-blocker-panel-domain-count = ×{ $count }
+flash-blocker-panel-paused-card = Diese Website steht auf Ihrer Whitelist. Anzeigen, Pop-ups und Tracker können geladen werden, bis Sie die Blockierung wieder aktivieren.
+flash-blocker-panel-allowlist = Whitelist verwalten
+flash-blocker-panel-allowlist-count =
+    { $count ->
+        [one] { $count } Website
+       *[other] { $count } Websites
+    }
+flash-blocker-panel-footer-stats = <b data-l10n-name="total">{ $count }</b> insgesamt blockiert · { $size } gespeichert
+flash-blocker-panel-detail-popup-note =
+    { $count ->
+        [one] { $count } Pop-up-Fenster wurde automatisch blockiert.
+       *[other] { $count } Pop-up-Fenster wurden automatisch blockiert.
+    }

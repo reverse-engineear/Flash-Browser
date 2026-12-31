@@ -1,0 +1,33 @@
+[DEFAULT]
+tags = "flash_theme"
+support-files = ["head.js"]
+
+["browser_flash_capture.js"]
+
+["browser_flash_content_capture.js"]
+support-files = [
+  "file_usercontent_media.html",
+  "../../../../../../dom/media/test/gizmo.mp4",
+  "../../../../../../dom/media/test/gizmo-noaudio.webm",
+  "../../../../../../toolkit/components/pdfjs/test/file_pdfjs_test.pdf",
+]
+
+["browser_flash_fullscreen.js"]
+
+["browser_flash_hidden_tabbar.js"]
+
+["browser_flash_option_effect.js"]
+
+["browser_flash_option_geometry.js"]
+
+["browser_flash_option_reach.js"]
+
+["browser_flash_preferences_capture.js"]
+
+["browser_flash_sheet_inert.js"]
+
+["browser_flash_style_migration.js"]
+
+["browser_flash_styles.js"]
+
+["browser_flashtheme.js"]

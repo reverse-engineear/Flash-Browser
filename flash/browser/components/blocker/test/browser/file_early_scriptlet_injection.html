@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<script>
+window.__wfSerializedRequest = JSON.stringify({
+  attestationRequest: {},
+  context: {client: {clientName: "WEB", userAgent: "channel"}},
+});
+window.__wfPlayerResponse = fetch("file_native_blocker.sjs?case=player").then(response => response.json());
+window.__wfManifest = new Promise((resolve, reject) => {
+  const xhr = new XMLHttpRequest();
+  xhr.open("GET", "file_native_blocker.sjs?case=manifest");
+  xhr.onload = () => resolve(xhr.responseText);
+  xhr.onerror = reject;
+  xhr.send();
+});
+</script>
+</head>
+<body>
+<div id="hide-target">cosmetic target</div>
+<div id="procedural-target"><span>procedural target</span></div>
+<details id="keep"><summary>Show details</summary>Page content</details>
+</body>
+</html>
